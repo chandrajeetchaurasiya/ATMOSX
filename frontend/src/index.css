@@ -1,0 +1,55 @@
+﻿:root {
+  font-family: 'DM Sans', Arial, sans-serif;
+  color: #eaf1fb;
+  background: #080e18;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+* { box-sizing: border-box; }
+html, body, #root { min-width: 320px; min-height: 100%; margin: 0; }
+body { min-height: 100vh; }
+button, input { font: inherit; }
+button:focus-visible, input:focus-visible { outline: 2px solid #63c6ff; outline-offset: 3px; }
+::selection { color: #07111e; background: #75d0ff; }
+
+@media (max-width: 1100px) {
+  .sidebar { width: 215px; min-width: 215px; }
+  .topbar { padding: 0 22px; gap: 15px; }
+  .dashboard-content { padding: 26px 22px; }
+  .command-layout { grid-template-columns: minmax(0,1fr) 245px; }
+}
+
+@media (max-width: 800px) {
+  .sidebar { position: fixed; inset: 0 auto 0 0; width: 250px; min-width: 250px; transform: translateX(-100%); transition: transform .25s ease; box-shadow: 20px 0 50px #0008; }
+  .sidebar.sidebar-open { transform: translateX(0); }
+  .mobile-menu { display: grid; }
+  .topbar { height: 65px; padding: 0 15px; gap: 10px; }
+  .breadcrumb { display: none; }
+  .global-search { width: auto; flex: 1; }
+  .top-actions { gap: 8px; }
+  .dashboard-content { padding: 24px 16px; }
+  .command-layout { grid-template-columns: 1fr; }
+  .layers-panel { display: block; }
+  .layer-list { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+
+@media (max-width: 540px) {
+  .welcome-row { align-items: flex-start; flex-direction: column; }
+  .welcome-row h1 { font-size: 27px; }
+  .date-chip { display: none; }
+  .earth-stage { height: 285px; }
+  .metrics-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .bottom-grid { grid-template-columns: 1fr; }
+  .dashboard-footer { flex-direction: column; }
+  .global-search kbd { display: none; }
+  .top-actions .unit-button { display: none; }
+  .label-north { left: 5%; }
+  .label-south { right: 5%; }
+  .earth-label { font-size: 6px; }
+  .globe-footer { font-size: 8px; }
+}

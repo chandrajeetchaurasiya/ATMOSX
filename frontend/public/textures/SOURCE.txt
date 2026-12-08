@@ -1,0 +1,6 @@
+Earth Day Texture
+Source: NASA Earth Observatory
+Dataset: Blue Marble Next Generation, July 2004
+Original imagery: MODIS Terra
+Source page: https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/
+Note: Historical surface imagery, not live satellite imagery.

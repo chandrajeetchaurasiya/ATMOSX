@@ -1,0 +1,8 @@
+﻿fastapi
+uvicorn[standard]
+pydantic-settings
+httpx
+sqlalchemy
+psycopg[binary]
+geoalchemy2
+redis
